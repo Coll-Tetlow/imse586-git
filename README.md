@@ -1,4 +1,8 @@
 ## Notes for UN Report 
 We plotted life expectancy over time.
+
 Each point represents a country.
-4th lineeeeeeeeeeeeeee
+
+Continents are grouped by color.
+
+This line was added directly on github.
